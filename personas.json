@@ -2,8 +2,8 @@
   {
     "id": "anna",
     "platform": "android",
-    "profile": "Retired teacher, 68, low patience with jargon, uses large text.",
-    "goal": "Create an account and set up her first item without help.",
+    "profile": "Soccer player, 15, high-school midfielder, small cheap phone with large text, new to apps.",
+    "goal": "Sign up as a player (born 2011), fill in a basic profile and find a tryout near you.",
     "locale": "en-GB",
     "geo": [51.5072, -0.1276],
     "device": {"name": "Small phone, Android 11", "profile": "Nexus 5", "android_api": 30, "font_scale": 1.3, "theme": "light"}
@@ -11,8 +11,8 @@
   {
     "id": "malik",
     "platform": "android",
-    "profile": "Student, 21, skips every text, taps fast, dark mode everywhere.",
-    "goal": "Reach the main feature as fast as possible, skipping optional steps.",
+    "profile": "Soccer player, 19, college striker, skips every text, taps fast, dark mode everywhere.",
+    "goal": "Sign up as a player, get your AI career path generated and open your training calendar as fast as possible.",
     "locale": "en-US",
     "geo": [40.7128, -74.006],
     "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark"}
@@ -20,8 +20,8 @@
   {
     "id": "layla",
     "platform": "android",
-    "profile": "Pharmacist, 39, reads Arabic, expects every screen to flow right to left.",
-    "goal": "Do the main task end to end and check that text, icons and arrows are mirrored.",
+    "profile": "Youth soccer coach, 39, phone set to Arabic, expects layouts to handle right-to-left text.",
+    "goal": "Sign up as a coach, set up the coach profile and search for players. Do not request coach verification.",
     "locale": "ar-EG",
     "geo": [30.0444, 31.2357],
     "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.15, "theme": "light"}
@@ -182,8 +182,8 @@
   {
     "id": "tom",
     "platform": "web",
-    "profile": "Plumber, 46, checks websites on an old small iPhone between jobs, has little time.",
-    "goal": "Find out what the site offers and how to get in touch, in under two minutes.",
+    "profile": "Parent of a 14-year-old player, 46, checks the site on an old small iPhone between jobs.",
+    "goal": "Understand what Prova Path is and sign up as a player for his son (born 2012), then look around the feed.",
     "locale": "en-GB",
     "geo": [51.5072, -0.1276],
     "device": {"name": "iPhone SE, Safari (WebKit)", "emulate": "iPhone SE", "theme": "light"}
@@ -200,8 +200,8 @@
   {
     "id": "lena",
     "platform": "web",
-    "profile": "Architect, 52, reads German, gets dizzy from moving pages, reduced motion on.",
-    "goal": "Read the main pages fully, legal pages included, and check that nothing moves on its own.",
+    "profile": "Soccer agent, 52, big iPhone, gets dizzy from moving pages, reads every word before tapping.",
+    "goal": "Sign up as a coach/agent, browse player profiles and add one to a watchlist.",
     "locale": "de-DE",
     "geo": [52.52, 13.405],
     "device": {"name": "iPhone 15 Pro Max, Safari (WebKit)", "emulate": "iPhone 15 Pro Max", "theme": "light", "reduce_motion": true}
@@ -209,8 +209,8 @@
   {
     "id": "arjun",
     "platform": "web",
-    "profile": "Student, 20, impatient, taps the first thing that looks clickable, increased contrast on.",
-    "goal": "Reach the main action of the site as fast as possible and report what slows him down.",
+    "profile": "Soccer player, 17, impatient, taps the first thing that looks clickable, types fast with typos.",
+    "goal": "Sign up as a player with a few wrong inputs first, then post something on the feed and try to connect with a coach.",
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}

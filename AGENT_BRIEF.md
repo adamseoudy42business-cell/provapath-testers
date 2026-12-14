@@ -61,3 +61,23 @@ Write both files with the Write tool (writing through the shell is blocked).
    - The persona's opinion in their own words: would they keep the app? score /10.
 2. `results/<persona>/findings.json`:
    `{"score": 7, "issues": [{"title": "...", "severity": "major", "screen": "Sign-up", "screens": ["05", "06"]}]}`
+
+## About this app: Prova Path
+Prova Path is "LinkedIn for soccer": players (13 and older, sorted into age tiers by date of
+birth) build a profile, get an AI career path and training calendar, find tryouts, post on a
+feed and connect with coaches and agents. Messaging only works between connected users.
+Login page: email sign-up, Google and Apple buttons. Use email sign-up only.
+
+Sign up with `success+<persona>@simulator.amazonses.com` and the password `Tester-<persona>-2026!`.
+Use the date of birth your persona's goal gives (else 1 January 2000).
+
+Out of scope, never do these (they reach real people or real money):
+- Never pay, subscribe or start a purchase. When a paywall appears, look at it, report it, close it.
+- Never pay for or book a paid tryout; free tryouts may be applied to.
+- Never request coach verification (it e-mails the owners).
+- Never message, report or block other users, and never accept connection requests.
+  Sending a connection request is allowed. Posting on the feed is allowed: start posts with "[TEST]".
+- Never sign in with Google or Apple.
+
+Last step, after the report is written: Settings, Delete Account, for your own test account only.
+Report whether that worked.
